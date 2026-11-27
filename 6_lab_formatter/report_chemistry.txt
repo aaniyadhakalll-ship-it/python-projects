@@ -1,0 +1,94 @@
+====================================================================
+  LAB REPORT — ARRHENIUS EQUATION — REACTION RATE VS TEMPERATURE
+  CHEMISTRY LABORATORY
+====================================================================
+
+EXPERIMENT DETAILS
+----------------------------------------
+  Student:   Morgan Li
+  Partner:   Amir Hassan
+  Course:    CHEM 301 — Physical Chemistry
+  Date:      2026-04-21
+
+OBJECTIVE
+----------------------------------------
+  Determine the relationship between temperature and reaction rate constant.
+  Apply Arrhenius equation to estimate activation energy Ea.
+
+THEORETICAL BACKGROUND
+----------------------------------------
+  Arrhenius equation: k = A × exp(−Ea/RT). Plotting ln(k) vs 1/T yields
+  slope = −Ea/R, allowing calculation of activation energy.
+
+RAW DATA TABLE
+----------------------------------------
+  Trial  temperature_C (°C)  reaction_rate (mol/L·s)  concentration_M (M)
+  -----  ------------------  -----------------------  -------------------
+  1      20.0                0.04                     0.5                
+  2      25.0                0.017                    0.48               
+  3      30.0                0.058                    0.46               
+  4      35.0                0.059                    0.44               
+  5      40.0                0.081                    0.42               
+  6      45.0                0.092                    0.4                
+  7      50.0                0.105                    0.38               
+  8      55.0                0.17                     0.36               
+  9      60.0                0.207                    0.34               
+  10     65.0                0.267                    0.32               
+
+CALCULATED QUANTITIES
+----------------------------------------
+  Trial  ln_rate  inv_temp_K
+  -----  -------  ----------
+  1      -3.2082  0.0034    
+  2      -4.0501  0.0034    
+  3      -2.8408  0.0033    
+  4      -2.827   0.0032    
+  5      -2.516   0.0032    
+  6      -2.3887  0.0031    
+  7      -2.2571  0.0031    
+  8      -1.7734  0.003     
+  9      -1.5746  0.003     
+  10     -1.321   0.003     
+
+UNIT CONVERSIONS
+----------------------------------------
+  Trial  temperature_C (converted)
+  -----  -------------------------
+  1      293.15                   
+  2      298.15                   
+  3      303.15                   
+  4      308.15                   
+  5      313.15                   
+  6      318.15                   
+  7      323.15                   
+  8      328.15                   
+  9      333.15                   
+  10     338.15                   
+
+STATISTICAL ANALYSIS
+----------------------------------------
+  temperature_C (°C)
+    Mean:    42.5
+    Std Dev: 15.1383
+    Min:     20.0   Max: 65.0
+  reaction_rate (mol/L·s)
+    Mean:    0.1096
+    Std Dev: 0.0799
+    Min:     0.0174   Max: 0.2669
+  concentration_M (M)
+    Mean:    0.41
+    Std Dev: 0.0606
+    Min:     0.32   Max: 0.5
+
+LINEAR REGRESSION
+----------------------------------------
+  X-axis: temperature_C (°C)
+  Y-axis: reaction_rate (mol/L·s)
+  Slope:     0.0049
+  Intercept: -0.1000
+  R²:        0.8733
+  Fit Quality: Moderate
+
+====================================================================
+  END OF REPORT
+====================================================================

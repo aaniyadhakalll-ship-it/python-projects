@@ -1,0 +1,4 @@
+timestamp,action,actor,detail
+2026-04-21 15:54:06,AUDIT_RUN,System,Full audit completed. 41 violations found.
+2026-04-21 15:54:06,ENABLE_MFA,Auditor,MFA enabled for laura.white
+2026-04-21 15:54:06,DISABLE_ACCOUNT,Auditor,Disabled nina.wong

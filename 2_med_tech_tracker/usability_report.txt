@@ -1,0 +1,65 @@
+======================================================================
+  MEDICAL TECHNOLOGY USABILITY EVALUATION — RANKED REPORT
+  Generated: 2026-04-21 15:54
+======================================================================
+
+DEVICE RANKINGS (composite weighted score)
+--------------------------------------------------
+  Rank  Device                       Manufacturer        Score Grade
+--------------------------------------------------
+  1     DiaCheck Elite               GlucoSense           9.08  A
+  2     InfuSmart Pro                MedTech Corp         8.25  B
+  3     RespiCare X                  AereMed              7.92  B
+  4     VitalScan 3                  BioSystems Ltd       7.38  C
+  5     NeedlePro 200                SurgiTech            6.17  D
+
+GAP ANALYSIS vs BENCHMARK
+--------------------------------------------------
+
+  DiaCheck Elite (Score: 9.08)
+    ergonomics             ▲ 1.50
+    learnability           ▲ 2.20
+    failure_recovery       ▲ 1.80
+    user_satisfaction      ▲ 1.50
+    task_completion        ▲ 1.50
+    error_rate             ▼ 2.00
+
+  InfuSmart Pro (Score: 8.25)
+    ergonomics             ▲ 1.00
+    learnability           ▲ 0.80
+    failure_recovery       ▲ 1.20
+    user_satisfaction      ▲ 0.50
+    task_completion        ▲ 1.00
+    error_rate             ▼ 1.00
+
+  RespiCare X (Score: 7.92)
+    ergonomics             ▲ 0.50
+    learnability           ▲ 0.50
+    failure_recovery       ▲ 0.80
+    user_satisfaction      ▲ 1.00
+    task_completion        ▲ 0.20
+    error_rate             ▼ 0.50
+
+  VitalScan 3 (Score: 7.38)
+    ergonomics             ▼ 0.50
+    learnability           ▲ 1.50
+    failure_recovery       ▼ 0.50
+    user_satisfaction      ▲ 0.00
+    task_completion        ▲ 0.00
+    error_rate             ▲ 0.50
+
+  NeedlePro 200 (Score: 6.17)
+    ergonomics             ▼ 1.00
+    learnability           ▼ 1.00
+    failure_recovery       ▼ 1.50
+    user_satisfaction      ▼ 1.00
+    task_completion        ▼ 1.00
+    error_rate             ▲ 1.50
+
+CRITICAL GAPS (below benchmark by >1.5 pts)
+--------------------------------------------------
+  ⚠ DiaCheck Elite            — error_rate is 2.0 pts below benchmark
+
+======================================================================
+  END OF REPORT
+======================================================================

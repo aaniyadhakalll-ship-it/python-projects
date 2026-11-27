@@ -1,0 +1,66 @@
+====================================================================
+  IAM COMPLIANCE AUDIT REPORT
+  Generated: 2026-04-21 15:54
+  Compliance Score: 0/100
+====================================================================
+
+USER ACCOUNT SUMMARY
+----------------------------------------
+  Total users:          40
+  Active accounts:      38
+  Inactive accounts:    2
+  MFA adoption (active):28/38  (74% )
+
+VIOLATIONS BY SEVERITY
+----------------------------------------
+  CRITICAL :   1  █
+  HIGH     :   3  ███
+  MEDIUM   :  37  █████████████████████████████████████
+  TOTAL    :  41
+
+ROLE DISTRIBUTION
+----------------------------------------
+  developer     10 users  (max: 10)
+  readonly      10 users  (max: 20)
+  analyst        7 users  (max: 15)
+  admin          5 users  (max: 3) ⚠ OVER LIMIT
+  manager        5 users  (max: 8)
+  auditor        5 users  (max: 4) ⚠ OVER LIMIT
+
+VIOLATIONS DETAIL
+----------------------------------------
+
+  [CRITICAL]
+  ⚠ mike.patel           — Admin account without MFA enabled
+
+  [HIGH]
+  ▲ laura.white          — Finance user holds admin role — policy violation
+  ▲ laura.white          — User holds both admin and auditor — segregation of duties violation
+  ▲ mike.patel           — User holds both admin and auditor — segregation of duties violation
+
+  [MEDIUM]
+  • alice.white          — Account inactive for 98 days
+  • alice.white          — Password is 222 days old — exceeds 180-day policy
+  • bob.wilson           — Account inactive for 135 days
+  • carlos.anderson      — Account inactive for 154 days
+  • ethan.jackson        — Account inactive for 169 days
+  • ethan.jackson        — Password is 206 days old — exceeds 180-day policy
+  • fiona.kim            — Account inactive for 94 days
+  • george.kim           — Account inactive for 170 days
+  • george.kim           — Password is 199 days old — exceeds 180-day policy
+  • hannah.kim           — Password is 227 days old — exceeds 180-day policy
+  ... and 27 more medium violations
+
+REMEDIATION PRIORITIES
+----------------------------------------
+  1. IMMEDIATE: Enable MFA on all admin accounts.
+  2. URGENT: Remove admin roles from Finance department users.
+  3. HIGH: Resolve segregation-of-duties violations.
+  4. MEDIUM: Review and disable/extend inactive accounts.
+  5. MEDIUM: Force password reset for stale credentials.
+
+  Next audit recommended: 2026-05-21
+
+====================================================================
+  END OF REPORT
+====================================================================

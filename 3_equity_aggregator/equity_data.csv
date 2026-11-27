@@ -1,0 +1,7 @@
+ticker,name,sector,industry,market_cap_M,price,pe_ratio,ps_ratio,pb_ratio,ev_ebitda,debt_to_equity,revenue_M,gross_margin,operating_margin,net_margin,eps,eps_growth_yoy,revenue_cagr,analyst_rating,flags,notes
+AAPL,Apple Inc.,Technology,Consumer Electronics,3100000,195.5,31.2,8.1,48.3,24.1,1.73,391035,44.41%,29.97%,25.62%,6.42,4.73%,-0.42%,Buy,,
+MSFT,Microsoft Corp.,Technology,Software,3300000,415.2,37.5,12.3,13.8,28.4,0.31,245122,69.04%,44.64%,35.96%,11.8,21.40%,11.19%,Buy,"High P/E (37.5) — growth priced in, monitor",
+INTC,Intel Corp.,Technology,Semiconductors,95000,22.1,8.1,1.4,0.95,7.2,0.84,53101,37.85%,-1.69%,-3.58%,-0.46,-15.00%,-8.23%,Sell,Low P/E (8.1) — possibly undervalued or distressed | EPS declined YoY (-15.0%),
+JNJ,Johnson & Johnson,Healthcare,Pharmaceuticals,380000,158.3,15.2,4.1,4.9,12.3,0.45,88780,67.36%,18.25%,8.11%,2.77,25.91%,-2.70%,Hold,,
+TSLA,Tesla Inc.,Consumer Discretionary,Electric Vehicles,800000,250.1,72.4,9.8,18.1,52.1,0.08,97690,17.18%,7.37%,7.27%,2.04,-52.56%,9.51%,Hold,"High P/E (72.4) — growth priced in, monitor | Low gross margin (17.2%) — pricing pressure? | EPS declined YoY (-52.6%)",
+XOM,ExxonMobil Corp.,Energy,Oil & Gas,510000,121.4,13.8,1.2,2.1,6.8,0.19,320000,18.12%,10.00%,9.38%,7.5,-15.64%,-10.41%,Hold,Low gross margin (18.1%) — pricing pressure? | EPS declined YoY (-15.6%),

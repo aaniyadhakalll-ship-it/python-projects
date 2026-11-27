@@ -1,0 +1,31 @@
+exp_id,date,amount,category,description,payment_method,recurring
+EXP-0001,2026-04-01,850.0,Rent,Monthly rent payment,E-Transfer,True
+EXP-0002,2026-04-03,145.3,Groceries,Weekly grocery shop,Debit,False
+EXP-0003,2026-04-10,52.8,Groceries,Midweek top-up,Debit,False
+EXP-0004,2026-04-17,67.5,Groceries,Weekend groceries,Debit,False
+EXP-0005,2026-04-05,45.2,Dining Out,Dinner with study group,Credit,False
+EXP-0006,2026-04-08,12.5,Dining Out,Lunch near campus,Cash,False
+EXP-0007,2026-04-14,78.4,Dining Out,Birthday dinner,Credit,False
+EXP-0008,2026-04-01,35.2,Transportation,Monthly bus pass,Debit,True
+EXP-0009,2026-04-09,18.5,Transportation,Rideshare — late class,Credit,False
+EXP-0010,2026-04-05,55.0,Utilities,Electricity bill,E-Transfer,True
+EXP-0011,2026-04-01,15.99,Subscriptions,Spotify,Credit,True
+EXP-0012,2026-04-01,14.99,Subscriptions,Netflix,Credit,True
+EXP-0013,2026-04-01,12.99,Subscriptions,ChatGPT Plus,Credit,True
+EXP-0014,2026-04-02,120.0,Books & Supplies,Textbooks — Semester 2,Debit,False
+EXP-0015,2026-04-06,22.5,Books & Supplies,Lab notebook & pens,Cash,False
+EXP-0016,2026-04-12,35.0,Entertainment,Concert tickets,Credit,False
+EXP-0017,2026-04-19,18.0,Entertainment,Movie + snacks,Cash,False
+EXP-0018,2026-04-07,45.0,Health,Pharmacy — cold medicine,Debit,False
+EXP-0019,2026-04-15,25.0,Clothing,Socks and basics,Debit,False
+EXP-0020,2026-04-01,150.0,Savings,Monthly savings transfer,E-Transfer,True
+EXP-0021,2026-04-11,8.5,Miscellaneous,Vending machine,Cash,False
+EXP-0022,2026-03-01,850.0,Rent,Monthly rent payment,E-Transfer,True
+EXP-0023,2026-03-15,280.0,Groceries,Monthly groceries total,Debit,False
+EXP-0024,2026-03-20,90.0,Dining Out,Various dining,Credit,False
+EXP-0025,2026-03-01,35.2,Transportation,Monthly bus pass,Debit,True
+EXP-0026,2026-03-05,50.0,Utilities,Electricity bill,E-Transfer,True
+EXP-0027,2026-03-01,43.97,Subscriptions,Streaming services,Credit,True
+EXP-0028,2026-03-03,75.0,Books & Supplies,Reference books,Debit,False
+EXP-0029,2026-03-18,60.0,Entertainment,Various entertainment,Credit,False
+EXP-0030,2026-03-01,150.0,Savings,Monthly savings transfer,E-Transfer,True

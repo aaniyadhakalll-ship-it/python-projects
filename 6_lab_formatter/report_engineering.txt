@@ -1,0 +1,94 @@
+====================================================================
+  LAB REPORT — TENSILE STRESS-STRAIN ANALYSIS — STEEL SAMPLE
+  ENGINEERING LABORATORY
+====================================================================
+
+EXPERIMENT DETAILS
+----------------------------------------
+  Student:   Samira Okonkwo
+  Partner:   Tom Fischer
+  Course:    ENGR 302 — Materials Science
+  Date:      2026-04-21
+
+OBJECTIVE
+----------------------------------------
+  Construct stress-strain curve for a steel specimen to determine
+  Young's modulus (E) and identify elastic behaviour region.
+
+THEORETICAL BACKGROUND
+----------------------------------------
+  Hooke's Law: σ = E × ε in the elastic region, where σ = stress (Pa),
+  ε = strain (dimensionless). Slope of linear region = E.
+
+RAW DATA TABLE
+----------------------------------------
+  Trial  strain (—)  stress_Pa (Pa)  load_N (N)
+  -----  ----------  --------------  ----------
+  1      0.002       780.88          0.078     
+  2      0.004       360.97          0.036     
+  3      0.006       810.19          0.081     
+  4      0.008       1610.0          0.161     
+  5      0.01        1898.06         0.19      
+  6      0.012       2524.8          0.253     
+  7      0.014       2701.57         0.27      
+  8      0.016       3059.4          0.306     
+  9      0.018       3368.9          0.337     
+  10     0.02        4248.82         0.425     
+
+CALCULATED QUANTITIES
+----------------------------------------
+  Trial  youngs_modulus_estimate
+  -----  -----------------------
+  1      390440.0               
+  2      90242.0                
+  3      135032.0               
+  4      201250.0               
+  5      189806.0               
+  6      210400.0               
+  7      192969.0               
+  8      191212.0               
+  9      187161.0               
+  10     212441.0               
+
+UNIT CONVERSIONS
+----------------------------------------
+  Trial  stress_Pa (converted)
+  -----  ---------------------
+  1      0.7809               
+  2      0.361                
+  3      0.8102               
+  4      1.61                 
+  5      1.8981               
+  6      2.5248               
+  7      2.7016               
+  8      3.0594               
+  9      3.3689               
+  10     4.2488               
+
+STATISTICAL ANALYSIS
+----------------------------------------
+  strain (—)
+    Mean:    0.011
+    Std Dev: 0.0061
+    Min:     0.002   Max: 0.02
+  stress_Pa (Pa)
+    Mean:    2136.359
+    Std Dev: 1264.2915
+    Min:     360.97   Max: 4248.82
+  load_N (N)
+    Mean:    0.2136
+    Std Dev: 0.1264
+    Min:     0.0361   Max: 0.4249
+
+LINEAR REGRESSION
+----------------------------------------
+  X-axis: strain (—)
+  Y-axis: stress_Pa (Pa)
+  Slope:     204286.2727
+  Intercept: -110.7900
+  R²:        0.9573
+  Fit Quality: Good
+
+====================================================================
+  END OF REPORT
+====================================================================

@@ -1,0 +1,66 @@
+====================================================================
+  CHANGE REQUEST & RELEASE MANAGEMENT — SDLC REPORT
+  Generated: 2026-04-21 15:54
+====================================================================
+
+OVERVIEW
+----------------------------------------
+  Total CRs:        41
+  Approved:         25
+  Rejected:         2
+  Implemented:      7
+  Failed/RolledBack:9
+  Approval Rate:    61.0%
+  Deployment Success Rate: 43.8%
+  Avg Lead Time:    4.9 days
+
+BY RISK LEVEL
+----------------------------------------
+  Low           4
+  Medium        8
+  High         12
+  Critical     17
+
+BY CR TYPE
+----------------------------------------
+  Standard       12
+  Normal         11
+  Emergency      10
+  Minor           8
+
+DEPLOYMENT OUTCOMES
+----------------------------------------
+  Success                 8
+  Partial Success         3
+  Failed                  3
+  Rolled Back             2
+
+MONTHLY CR VOLUME
+----------------------------------------
+  2026-01    3  ███
+  2026-02   12  ████████████
+  2026-03    9  █████████
+  2026-04   17  █████████████████
+
+RECENT FAILED/ROLLED BACK DEPLOYMENTS
+----------------------------------------
+  CR-0028  [Critical]  Archive inactive user accounts — GDPR
+           Outcome: Success  |  Env: Testing
+  CR-0030  [High]  Database schema migration — orders table
+           Outcome: Success  |  Env: Production
+  CR-0034  [Low]  Kubernetes cluster version upgrade
+           Outcome: Rolled Back  |  Env: Production
+  CR-0036  [Critical]  Rollout feature flags for A/B testing
+           Outcome: Failed  |  Env: Development
+  CR-0039  [Medium]  Firewall rule update — restrict port 22
+           Outcome: Success  |  Env: Testing
+
+KEY METRICS vs ITIL TARGETS
+----------------------------------------
+  Approval Rate Target: >85%   Actual: 61.0% ✗
+  Success Rate Target:  >90%   Actual: 43.8% ✗
+  Avg Lead Time Target: <7 days Actual: 4.9 days ✓
+
+====================================================================
+  END OF REPORT
+====================================================================

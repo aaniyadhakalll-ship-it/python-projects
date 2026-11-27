@@ -1,0 +1,66 @@
+====================================================================
+  STUDENT BUDGET REPORT — 2026-04
+  Generated: 2026-04-21 15:54
+====================================================================
+
+MONTHLY OVERVIEW
+----------------------------------------
+  Total Budget:      $ 1930.00
+  Total Spent:       $ 1828.37
+  Net Remaining:     $  101.63
+  Savings Rate:      5.3%
+
+BUDGET vs ACTUAL BY CATEGORY
+--------------------------------------------------------------------
+  Category                 Budget   Actual   Variance   %Used
+--------------------------------------------------------------------
+  Rent                   $ 900.00 $ 850.00 $   -50.00   94.4% ↑
+  Groceries              $ 300.00 $ 265.60 $   -34.40   88.5% ↑
+  Dining Out             $ 150.00 $ 136.10 $   -13.90   90.7% ↑
+  Transportation         $  80.00 $  53.70 $   -26.30   67.1%
+  Utilities              $  60.00 $  55.00 $    -5.00   91.7% ↑
+  Subscriptions          $  40.00 $  43.97 $    +3.97  109.9% ⚠
+  Books & Supplies       $  50.00 $ 142.50 $   +92.50  285.0% ⚠
+  Entertainment          $  60.00 $  53.00 $    -7.00   88.3% ↑
+  Health                 $  50.00 $  45.00 $    -5.00   90.0% ↑
+  Clothing               $  40.00 $  25.00 $   -15.00   62.5%
+  Savings                $ 150.00 $ 150.00 $    +0.00  100.0% ↑
+  Miscellaneous          $  50.00 $   8.50 $   -41.50   17.0%
+
+TOP SPENDING CATEGORIES
+----------------------------------------
+  Rent                   $850.00  (94% of budget)
+  Groceries              $265.60  (89% of budget)
+  Savings                $150.00  (100% of budget)
+  Books & Supplies       $142.50  (285% of budget)
+  Dining Out             $136.10  (91% of budget)
+
+ALERTS & WARNINGS
+----------------------------------------
+  ⚠ WARNING:      Rent                 at 94% of budget ($850.00 / $900.00)
+  ⚠ WARNING:      Groceries            at 89% of budget ($265.60 / $300.00)
+  ⚠ WARNING:      Dining Out           at 91% of budget ($136.10 / $150.00)
+  ⚠ WARNING:      Utilities            at 92% of budget ($55.00 / $60.00)
+  ⚠ OVER BUDGET:  Subscriptions        spent $43.97 vs $40.00 ($3.97 over)
+  ⚠ OVER BUDGET:  Books & Supplies     spent $142.50 vs $50.00 ($92.50 over)
+  ⚠ WARNING:      Entertainment        at 88% of budget ($53.00 / $60.00)
+  ⚠ WARNING:      Health               at 90% of budget ($45.00 / $50.00)
+  ⚠ WARNING:      Savings              at 100% of budget ($150.00 / $150.00)
+
+MONTH-OVER-MONTH TREND (Top Categories)
+----------------------------------------
+  Rent                   → $0.00 vs 2026-03
+  Groceries              ↓ $14.40 vs 2026-03
+  Savings                → $0.00 vs 2026-03
+  Books & Supplies       ↑ $67.50 vs 2026-03
+  Dining Out             ↑ $46.10 vs 2026-03
+
+RECOMMENDATIONS
+----------------------------------------
+  • Reduce Subscriptions spending by $3.97 next month.
+  • Reduce Books & Supplies spending by $92.50 next month.
+  • Savings rate below 10% — consider reviewing subscriptions.
+
+====================================================================
+  END OF REPORT
+====================================================================
